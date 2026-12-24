@@ -1,0 +1,5 @@
+target/
+build/
+dist/
+*.zip
+.DS_Store
