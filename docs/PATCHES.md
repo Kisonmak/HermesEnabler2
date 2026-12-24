@@ -90,7 +90,7 @@ After the patch the Watch profile contains:
 
 ```
 AppGroups : ['group.com.example.HermesEnabler.2VFT29JNQ4.2VFT29JNQ4']
-Devices   : ['00008150-00154C290CD8C01C', '00008310-000A4A103A88E01E']
+Devices   : ['<iphone-udid>', '<watch-udid>']
 ```
 
 ---
