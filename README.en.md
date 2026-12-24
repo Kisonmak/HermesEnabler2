@@ -68,6 +68,8 @@ incomplete install:
 - `Hermès – Fathom and Wonder (2026)`
 - `Hermès – Faubourg Party (2025)`
 
+![iPhone Watch app "My Faces" showing the two injected Hermès faces](assets/watch-faces-27.3.1.png)
+
 Why (see upstream `HermesEnabler 1.7.1`, `HermesCompanion/HermesFaceSync.m`,
 lines 12–13 and 554–560): starting with watchOS 27.3, `MobileContainerManager`
 refuses writes to MobileGestalt, so the old `DeviceBrand` spoof that unlocked the

@@ -66,6 +66,8 @@ SHA256：`fd8cb53469c89553a08adfa3a7ca2de1a4471246ce12cdaae320ea5dfd207c60`（�
 - `Hermès – Fathom and Wonder (2026)`
 - `Hermès – Faubourg Party (2025)`
 
+![iPhone「Watch」App 我的表盘：显示两个注入的 Hermès 表盘](assets/watch-faces-27.3.1.png)
+
 原因（见上游 `HermesEnabler 1.7.1` 源码 `HermesCompanion/HermesFaceSync.m` 第 12–13、554–560 行）：watchOS 27.3 起 `MobileContainerManager` 拒绝写 MobileGestalt，原先靠伪装 `DeviceBrand` 解锁整批 Hermès 表盘的路子失效；现在改走 iPhone 端 FaceSync 表盘同步，而系统里自带的 Hermès 表盘包只有这两个。27.3.1 不在手表端 `WatchBuildSupport.swift` 白名单内，手表端会提示 Continue on Phone，需在 iPhone 端 `Add Hermès Faces` 注入这两个表盘。
 
 **⚠️ 风险警告：在非 Hermès 硬件上选中/切换到任一注入表盘，会导致 ClockFace 反复重启或黑屏。** App 默认不会主动切换当前表盘，点选属于自愿操作；若已出现黑屏或重启循环，在 iPhone「Watch」App 里切回任意普通表盘即可恢复。

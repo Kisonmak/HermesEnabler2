@@ -10,6 +10,8 @@ rm -rf "$STAGE"; mkdir -p "$STAGE"
 cp -R "$APP" "$STAGE/"
 ln -s /Applications "$STAGE/Applications"
 cp README.md LICENSE THIRD_PARTY_LICENSES.md "$STAGE/"
+mkdir -p "$STAGE/assets"
+cp assets/watch-faces-27.3.1.png "$STAGE/assets/"
 
 mkdir -p dist
 rm -f dist/*.dmg
